@@ -755,3 +755,8 @@ body.light-theme .timelapse-btn:hover {
     color: #fff;
     border-color: #00c853;
 }
+
+/* Dark mode tile filter - inverts OSM tiles to dark theme */
+.dark-tiles {
+    filter: invert(100%) hue-rotate(180deg) brightness(95%) contrast(90%);
+}
